@@ -1,0 +1,501 @@
+tile_id,filename,photointerp_label,photointerp_confidence,photointerp_notes,annotator,gemini_label,region,county,prefecture
+41490,tile_41490.png,D,med,Wide canal/river plus rectangular aquaculture ponds; land is secondary; some black masks,author_photointerp_v1,D,Central,Tongzhou,Nantong
+36791,tile_36791.png,C,high,Dense residential/industrial rooftops dominate; small pond cluster top-right only,author_photointerp_v1,C,Central,Hai'an,Nantong
+36547,tile_36547.png,B,high,Small mottled parcels with scattered farmhouses; diagonal canal secondary,author_photointerp_v1,A,Central,Rudong,Nantong
+43220,tile_43220.png,D,high,Open turbid water with ships dominates; port strip along top shore only,author_photointerp_v1,D,Central,Jingjiang,Taizhou
+49178,tile_49178.png,C,med,Dense residential/industrial on right and bottom; left-central fragmented fields; hard B/C split,author_photointerp_v1,C,South,Xishan,Wuxi
+43250,tile_43250.png,B,high,"Dense small N-S strips, mottled greens, many interspersed houses; prefer B over A",author_photointerp_v1,B,Central,Haimen,Nantong
+23510,tile_23510.png,D,med,Near-featureless uniform olive expanse; no field boundaries/buildings; open water/tidal likely,author_photointerp_v1,D,North,Sihong,Suqian
+25581,tile_25581.png,B,high,"Irregular mottled parcels, scattered house clusters; small aquaculture corner only",author_photointerp_v1,D,Central,Baoying,Yangzhou
+44734,tile_44734.png,D,med,Dark rectangular pond grid left/center vs industrial/residential right; ponds dominate area,author_photointerp_v1,D,Central,Jingjiang,Taizhou
+43942,tile_43942.png,C,high,Near-continuous dense urban fabric with red track; canal minor,author_photointerp_v1,C,South,Danyang,Zhenjiang
+47580,tile_47580.png,C,high,"Dense urban blocks, construction, sports field; canal secondary",author_photointerp_v1,C,South,Wujin,Changzhou
+21650,tile_21650.png,B,med,Mottled small parcels and houses mixed with narrow dark pond strips; not dense C core,author_photointerp_v1,D,North,Jianhu,Yancheng
+39111,tile_39111.png,C,high,"Dense grids of buildings, large yards, major crossroads; canal secondary",author_photointerp_v1,C,Central,Hanjiang,Yangzhou
+52895,tile_52895.png,D,high,~75% open water; small land corner with fragmented fields/houses,author_photointerp_v1,D,South,Yixing,Wuxi
+47264,tile_47264.png,B,med,Irregular dark-green cropland with scattered houses; highway and river secondary; many masks,author_photointerp_v1,B,South,Jiangning,Nanjing
+37038,tile_37038.png,C,high,Dense industrial/urban roofs dominate; canal and haze/masks secondary,author_photointerp_v1,C,Central,Jiangyan,Taizhou
+39339,tile_39339.png,C,med,Dense built-up bottom half vs mottled green top half; C slightly dominant,author_photointerp_v1,A,South,Luhe,Nanjing
+24246,tile_24246.png,C,high,Dense blue/white industrial roofs ~75%+; fringe fields minor,author_photointerp_v1,C,North,Hongze,Huai'an
+38047,tile_38047.png,B,high,Classic small mottled fields with scattered rural houses,author_photointerp_v1,B,Central,Yizheng,Yangzhou
+37284,tile_37284.png,B,med,Mottled small fields plus dense village bottom; peri-urban B/C hard case,author_photointerp_v1,A,Central,Jiangdu,Yangzhou
+35636,tile_35636.png,B,med,Grid fields but small/mottled with many rural houses; A/B prefer B,author_photointerp_v1,A,South,Luhe,Nanjing
+54973,tile_54973.png,D,high,Open water with spiral sediment/algae pattern; no land features,author_photointerp_v1,D,South,Wuxian,Suzhou
+40899,tile_40899.png,D,high,Wide river with bridge dominates; small land corners only,author_photointerp_v1,D,South,Zhenjiang,Zhenjiang
+38327,tile_38327.png,C,high,Highway interchange plus dense residential/industrial clusters,author_photointerp_v1,B,Central,Hanjiang,Yangzhou
+53995,tile_53995.png,B,high,Small mottled parcels with dispersed rural houses,author_photointerp_v1,A,South,Gaochun,Nanjing
+11075,tile_11075.png,C,high,"Dense urban blocks, stadium, major road grid",author_photointerp_v1,C,North,Pizhou,Xuzhou
+38065,tile_38065.png,C,high,Near-complete dense residential grid,author_photointerp_v1,C,Central,Yangzhou,Yangzhou
+11296,tile_11296.png,D,med,Central/lower aquaculture pond grid is largest contiguous class; village/industry also large,author_photointerp_v1,B,North,Tongshan,Xuzhou
+24053,tile_24053.png,A,high,"Large orderly rectangular fields, homogeneous blocks; few buildings",author_photointerp_v1,A,North,Yiancheng,Yancheng
+31366,tile_31366.png,A,high,Large orderly homogeneous green field blocks,author_photointerp_v1,D,North,Jinhu,Huai'an
+35722,tile_35722.png,B,med,Some large rectangles but ribbon housing and mottling; A/B prefer B,author_photointerp_v1,A,Central,Hai'an,Nantong
+16021,tile_16021.png,C,med,Dense blue/white industrial complex on right/bottom outweighs left fragmented fields,author_photointerp_v1,C,North,Binhai,Yancheng
+25267,tile_25267.png,B,low,Blurry mottled green/brown; no clear A regularity or dense C,author_photointerp_v1,D,North,Hongze,Huai'an
+24577,tile_24577.png,B,med,"Mix of larger strips, greenhouses, houses, winding river; overall fragmented",author_photointerp_v1,B,North,Dafeng,Yancheng
+23585,tile_23585.png,D,med,Long dark rectangular aquaculture ponds dominate grid; ribbon houses secondary,author_photointerp_v1,D,North,Sheyang,Yancheng
+10257,tile_10257.png,D,high,Large central lake with islands; urban periphery secondary,author_photointerp_v1,D,North,Tongshan,Xuzhou
+56127,tile_56127.png,C,high,Dense residential/industrial majority; fragmented green pockets,author_photointerp_v1,C,South,Wuxian,Suzhou
+51754,tile_51754.png,C,high,Dense mixed residential/industrial roofs dominate,author_photointerp_v1,C,South,Yixing,Wuxi
+35960,tile_35960.png,D,med,Extensive aquaculture pond grids plus village; ponds largest share,author_photointerp_v1,D,Central,Jiangyan,Taizhou
+43197,tile_43197.png,D,med,Wide river ~40-50% with bridge; remaining land fragmented B; water most contiguous,author_photointerp_v1,D,South,Yangzhong,Zhenjiang
+39660,tile_39660.png,B,high,Small dark-green parcels densely interrupted by ribbon housing,author_photointerp_v1,A,Central,Taixing,Taizhou
+29280,tile_29280.png,B,med,Mottled fields majority vs dense white industrial right; B slightly larger,author_photointerp_v1,A,Central,Xinghua,Taizhou
+37531,tile_37531.png,C,high,Dense industrial/commercial roofs and pavement,author_photointerp_v1,C,Central,Yangzhou,Yangzhou
+39372,tile_39372.png,B,med,Mottled small parcels and houses; water and roads present but not dominant,author_photointerp_v1,B,Central,Hanjiang,Yangzhou
+54041,tile_54041.png,D,med,Featureless uniform dark greenish expanse; no field lines/buildings,author_photointerp_v1,D,South,Yixing,Wuxi
+5361,tile_05361.png,D,med,Winding river plus dense ponds upper ~60%; lower fields secondary,author_photointerp_v1,D,North,Lianyungang,Lianyungang
+41980,tile_41980.png,B,high,Narrow field strips densely interrupted by houses; highway crosses,author_photointerp_v1,B,Central,Tongzhou,Nantong
+27437,tile_27437.png,D,high,Dense dark aquaculture pond grid covers most of tile,author_photointerp_v1,D,Central,Xinghua,Taizhou
+48667,tile_48667.png,C,high,Dense residential/industrial on both sides of canal,author_photointerp_v1,C,South,Changshu,Suzhou
+19455,tile_19455.png,C,high,Dense blue/white industrial-residential grid,author_photointerp_v1,C,North,Funing,Yancheng
+24843,tile_24843.png,A,high,Long orderly rectangular strips; minimal built-up,author_photointerp_v1,A,North,Dafeng,Yancheng
+33549,tile_33549.png,B,high,"Small/medium mottled fields, village clusters, scattered ponds",author_photointerp_v1,B,Central,Xinghua,Taizhou
+12735,tile_12735.png,B,high,Small mottled parcels with linear roadside housing,author_photointerp_v1,B,North,Guannan,Lianyungang
+34339,tile_34339.png,B,high,Small mottled grid fields with industrial/residential clusters and canal,author_photointerp_v1,A,Central,Jiangdu,Yangzhou
+50482,tile_50482.png,B,high,"Mottled small parcels, central village, quarry/industrial patches",author_photointerp_v1,B,South,Liyang,Changzhou
+36230,tile_36230.png,C,med,Dense industrial roofs top half vs fragmented fields/village bottom; C dominant,author_photointerp_v1,C,Central,Taizhou,Taizhou
+10891,tile_10891.png,D,high,Corduroy dark aquaculture strips plus wide diagonal canal,author_photointerp_v1,A,North,Guanyun,Lianyungang
+25017,tile_25017.png,D,low,Near-featureless uniform green; could be water or mega-field; no clear boundaries,author_photointerp_v1,D,North,Hongze,Huai'an
+42244,tile_42244.png,C,med,Heavy black mask; visible area dense industrial roofs/roads,author_photointerp_v1,C,Central,Tongzhou,Nantong
+31413,tile_31413.png,B,high,Small brown grid parcels with ponds and corner houses; prefer B over A,author_photointerp_v1,A,Central,Xinghua,Taizhou
+39915,tile_39915.png,B,high,Small parcels with dense interspersed housing; masks/haze,author_photointerp_v1,B,Central,Taixing,Taizhou
+5765,tile_05765.png,B,high,Mottled small fields with village cluster; grid but not large homogeneous A,author_photointerp_v1,A,North,Feng,Xuzhou
+38298,tile_38298.png,B,high,"Irregular mottled fields, village cluster, winding waterway",author_photointerp_v1,B,South,Luhe,Nanjing
+26298,tile_26298.png,B,high,Mottled fields with linear village strip; river edge secondary,author_photointerp_v1,A,North,Xuyi,Huai'an
+46565,tile_46565.png,C,high,Dense industrial park grid; large black masks,author_photointerp_v1,C,Central,Tongzhou,Nantong
+20506,tile_20506.png,C,high,Dense built-up right/center outweighs left fragmented fields,author_photointerp_v1,C,North,Huaiyin,Huai'an
+37344,tile_37344.png,B,med,Orderly strips but central housing ribbon; A/B prefer B; heavy top/bottom masks,author_photointerp_v1,A,Central,Rudong,Nantong
+44997,tile_44997.png,C,high,Dense industrial warehouse grid; masks on sides,author_photointerp_v1,C,South,Shazhou,Suzhou
+49719,tile_49719.png,B,med,"Mix of small fields, forest patch, and village clusters",author_photointerp_v1,A,South,Xishan,Wuxi
+49677,tile_49677.png,A,high,Large homogeneous orderly green field blocks,author_photointerp_v1,A,South,Jintan,Changzhou
+35404,tile_35404.png,D,high,Open water majority; thin land strip with fragmented fringe,author_photointerp_v1,D,Central,Hanjiang,Yangzhou
+4720,tile_04720.png,C,high,Dense urban/industrial with road grid and roundabouts,author_photointerp_v1,C,North,Feng,Xuzhou
+2366,tile_02366.png,B,high,Mottled parcels with multiple village clusters in canal/road grid,author_photointerp_v1,B,North,Feng,Xuzhou
+42382,tile_42382.png,C,high,Dense urban housing blocks and athletic track,author_photointerp_v1,C,South,Jiangpu,Nanjing
+40714,tile_40714.png,B,high,Small dark-green parcels with ribbon rural houses; large masks,author_photointerp_v1,A,Central,Rudong,Nantong
+7982,tile_07982.png,B,med,Hill forest plus village clusters and irregular small plots; B vs C mixed,author_photointerp_v1,C,North,Lianyungang,Lianyungang
+6934,tile_06934.png,B,med,"Mottled small plots, village clusters, and ponds; B matrix",author_photointerp_v1,C,North,Lianyungang,Lianyungang
+11932,tile_11932.png,B,high,Narrow mottled field strips with dense ribbon housing,author_photointerp_v1,A,North,Guanyun,Lianyungang
+17497,tile_17497.png,B,high,"Small irregular mottled fields, houses, winding canal",author_photointerp_v1,B,North,Funing,Yancheng
+41430,tile_41430.png,B,high,Small irregular green parcels with village and waterside industry,author_photointerp_v1,B,South,Yangzhong,Zhenjiang
+50556,tile_50556.png,B,med,Industrial and dense housing mixed with small dark parcels; B/C hard case,author_photointerp_v1,D,South,Taicang,Suzhou
+53317,tile_53317.png,B,high,Irregular mottled fields with scattered rural clusters,author_photointerp_v1,A,South,Liyang,Changzhou
+45755,tile_45755.png,C,high,Dense urban residential blocks and roads,author_photointerp_v1,C,South,Jiangyin,Wuxi
+18765,tile_18765.png,C,high,Large paved/airport-like strip plus road/building clusters dominate,author_photointerp_v1,C,North,Lianshui,Huai'an
+41422,tile_41422.png,C,high,Dense industrial warehouse/road grid,author_photointerp_v1,C,South,Dantu,Zhenjiang
+46288,tile_46288.png,B,high,Green fields heavily cut by ribbon housing lines,author_photointerp_v1,A,South,Shazhou,Suzhou
+43915,tile_43915.png,B,high,Hilly forest with irregular small plots and linear village,author_photointerp_v1,B,South,Jiangning,Nanjing
+15350,tile_15350.png,C,high,Dense urban top and stadium area outweigh bottom-left small plots,author_photointerp_v1,C,North,Guannan,Lianyungang
+42398,tile_42398.png,B,med,Forest/hills with village clusters and irregular small plots; not dense C,author_photointerp_v1,B,South,Jiangning,Nanjing
+44511,tile_44511.png,C,high,Dense urban with multiple athletic tracks,author_photointerp_v1,C,Central,Nantong,Nantong
+22951,tile_22951.png,C,high,Dense industrial/residential center-bottom outweighs top fragmented fields,author_photointerp_v1,C,North,Yiancheng,Yancheng
+52913,tile_52913.png,A,med,Very homogeneous green with faint large field lines; could be confused with water,author_photointerp_v1,D,South,Wuxian,Suzhou
+52417,tile_52417.png,B,med,"Highly mixed canal, aquaculture block, industry, village, and small fields; B matrix",author_photointerp_v1,D,South,Liyang,Changzhou
+43751,tile_43751.png,C,med,Heavy masks; visible area dense residential/industrial,author_photointerp_v1,C,Central,Tongzhou,Nantong
+37829,tile_37829.png,B,med,"Extreme mosaic of small parcels, houses, ponds, and industrial roofs",author_photointerp_v1,B,Central,Jiangyan,Taizhou
+37029,tile_37029.png,C,high,Dense urban with tracks and central canal secondary,author_photointerp_v1,C,Central,Taizhou,Taizhou
+47922,tile_47922.png,B,high,Mottled small parcels with village clusters; upper-right mask,author_photointerp_v1,B,Central,Qidong,Nantong
+44182,tile_44182.png,C,high,Dense urban grid with canals secondary,author_photointerp_v1,C,South,Jurong,Zhenjiang
+14485,tile_14485.png,B,high,Narrow strip fields mottled with linear housing; A/B prefer B,author_photointerp_v1,A,North,Guannan,Lianyungang
+30650,tile_30650.png,A,med,Large orderly rectangular fields dominate; SW corner more fragmented,author_photointerp_v1,A,North,Dongtai,Yancheng
+31912,tile_31912.png,D,high,open water with narrow bank-side development,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+25276,tile_25276.png,D,high,open water,author_photointerp_v1,D,North,Hongze,Huai'an
+42738,tile_42738.png,B,high,mixed small cropland parcels and settlement,author_photointerp_v1,B,Central,Tongzhou,Nantong
+24229,tile_24229.png,D,low,water-dominated; haze obscures detail,author_photointerp_v1,D,North,Sihong,Suqian
+52008,tile_52008.png,D,high,open water,author_photointerp_v1,D,South,Xishan,Wuxi
+44009,tile_44009.png,B,low,mixed cropland; nodata_heavy,author_photointerp_v1,B,Central,Tongzhou,Nantong
+29031,tile_29031.png,C,high,dense urban structures,author_photointerp_v1,D,Central,Xinghua,Taizhou
+38640,tile_38640.png,D,high,rectilinear aquaculture ponds,author_photointerp_v1,A,Central,Rugao,Nantong
+35100,tile_35100.png,B,med,mixed cropland with scattered settlement,author_photointerp_v1,B,South,Luhe,Nanjing
+42468,tile_42468.png,D,low,ponds/water; nodata_heavy,author_photointerp_v1,D,Central,Rugao,Nantong
+45208,tile_45208.png,B,med,rural mosaic with scattered buildings,author_photointerp_v1,A,South,Danyang,Zhenjiang
+27426,tile_27426.png,C,high,dense industrial structures,author_photointerp_v1,C,Central,Xinghua,Taizhou
+47090,tile_47090.png,D,high,pond and marsh water,author_photointerp_v1,A,South,Changshu,Suzhou
+37051,tile_37051.png,B,med,small regular cropland parcels,author_photointerp_v1,A,Central,Hai'an,Nantong
+49447,tile_49447.png,C,high,dense industrial structures,author_photointerp_v1,C,South,Xishan,Wuxi
+47795,tile_47795.png,B,med,mixed cropland and settlement,author_photointerp_v1,B,South,Jiangning,Nanjing
+38330,tile_38330.png,C,high,dense built-up area,author_photointerp_v1,C,Central,Yangzhou,Yangzhou
+32705,tile_32705.png,D,low,water-dominated; haze obscures detail,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+54717,tile_54717.png,B,med,fragmented rural parcels and houses,author_photointerp_v1,C,South,Yixing,Wuxi
+22255,tile_22255.png,B,high,small rectangular cropland parcels,author_photointerp_v1,A,North,Qingjiang,Huai'an
+14637,tile_14637.png,B,high,fragmented fields and dispersed settlement,author_photointerp_v1,A,North,Suyu,Suqian
+44151,tile_44151.png,B,med,mixed rural settlement and irregular fields,author_photointerp_v1,C,South,Jiangpu,Nanjing
+55424,tile_55424.png,D,high,open water,author_photointerp_v1,D,South,Wuxian,Suzhou
+43504,tile_43504.png,A,high,large aligned cropland fields,author_photointerp_v1,C,Central,Tongzhou,Nantong
+29545,tile_29545.png,B,high,cropland mosaic with industrial buildings,author_photointerp_v1,C,Central,Xinghua,Taizhou
+35445,tile_35445.png,B,high,fragmented cropland and rural settlement,author_photointerp_v1,B,Central,Hai'an,Nantong
+32986,tile_32986.png,C,high,dense industrial structures,author_photointerp_v1,C,Central,Gaoyou,Yangzhou
+23316,tile_23316.png,A,high,large aligned cropland blocks,author_photointerp_v1,B,North,Qingjiang,Huai'an
+10849,tile_10849.png,B,med,mixed cropland and village,author_photointerp_v1,C,North,Donghai,Lianyungang
+41670,tile_41670.png,C,high,dense residential development,author_photointerp_v1,C,South,Zhenjiang,Zhenjiang
+38920,tile_38920.png,B,low,cropland/water mix; nodata_heavy,author_photointerp_v1,B,Central,Rudong,Nantong
+51959,tile_51959.png,B,med,fragmented rural parcels and settlement,author_photointerp_v1,A,South,Liyang,Changzhou
+43259,tile_43259.png,B,high,narrow strip-like cropland parcels,author_photointerp_v1,A,Central,Qidong,Nantong
+45440,tile_45440.png,B,med,"mixed fields, water channels, and settlement",author_photointerp_v1,B,South,Jiangning,Nanjing
+15951,tile_15951.png,B,med,fragmented rural settlement,author_photointerp_v1,B,North,Suqian,Suqian
+57056,tile_57056.png,A,high,large orderly aligned fields,author_photointerp_v1,B,South,Wujiang,Suzhou
+40417,tile_40417.png,B,med,small cropland parcels and transport corridor,author_photointerp_v1,A,Central,Taixing,Taizhou
+16861,tile_16861.png,B,med,mixed farmland and sparse development,author_photointerp_v1,B,North,Binhai,Yancheng
+45258,tile_45258.png,C,high,dense industrial and urban structures,author_photointerp_v1,C,South,Shazhou,Suzhou
+55415,tile_55415.png,D,high,open water,author_photointerp_v1,D,South,Wuxian,Suzhou
+44758,tile_44758.png,D,high,open water,author_photointerp_v1,D,Central,Nantong,Nantong
+11429,tile_11429.png,D,high,rectilinear aquaculture ponds,author_photointerp_v1,D,North,Xiangshui,Yancheng
+14622,tile_14622.png,B,med,fragmented cropland with rural buildings,author_photointerp_v1,B,North,Suining,Xuzhou
+53400,tile_53400.png,C,high,dense industrial complex,author_photointerp_v1,C,South,Kunshan,Suzhou
+45690,tile_45690.png,C,high,dense urban structures,author_photointerp_v1,B,South,Jiangning,Nanjing
+46569,tile_46569.png,C,low,industrial structures; nodata_heavy,author_photointerp_v1,C,Central,Tongzhou,Nantong
+44204,tile_44204.png,B,med,mixed cropland and scattered settlement,author_photointerp_v1,A,South,Danyang,Zhenjiang
+14849,tile_14849.png,B,med,cropland crossed by major road,author_photointerp_v1,B,North,Suining,Xuzhou
+12139,tile_12139.png,A,med,large aligned cropland fields,author_photointerp_v1,A,North,Xinyi,Xuzhou
+44164,tile_44164.png,C,high,dense built-up area,author_photointerp_v1,C,South,Jiangning,Nanjing
+23787,tile_23787.png,C,high,dense town structures,author_photointerp_v1,C,North,Yiancheng,Yancheng
+26907,tile_26907.png,B,high,mixed cropland and scattered settlement,author_photointerp_v1,A,North,Yandu,Yancheng
+37320,tile_37320.png,B,med,small regular cropland parcels,author_photointerp_v1,D,Central,Hai'an,Nantong
+28762,tile_28762.png,C,high,dense industrial structures,author_photointerp_v1,D,Central,Xinghua,Taizhou
+33820,tile_33820.png,B,med,fragmented cropland with ponds,author_photointerp_v1,A,Central,Jiangyan,Taizhou
+23798,tile_23798.png,B,med,mixed cropland parcels,author_photointerp_v1,A,North,Dafeng,Yancheng
+37050,tile_37050.png,C,high,dense industrial structures,author_photointerp_v1,B,Central,Hai'an,Nantong
+49942,tile_49942.png,B,med,mixed rural parcels and large buildings,author_photointerp_v1,A,South,Liyang,Changzhou
+51741,tile_51741.png,B,med,fragmented rural settlement,author_photointerp_v1,A,South,Liyang,Changzhou
+56800,tile_56800.png,D,high,open water,author_photointerp_v1,D,South,Wuxian,Suzhou
+25885,tile_25885.png,A,med,large aligned cropland fields,author_photointerp_v1,A,North,Dafeng,Yancheng
+4208,tile_04208.png,C,high,dense town structures,author_photointerp_v1,C,North,Pei,Xuzhou
+39439,tile_39439.png,B,med,narrow cropland parcels and channels,author_photointerp_v1,B,Central,Rudong,Nantong
+51337,tile_51337.png,B,med,mixed fields and industrial compound,author_photointerp_v1,D,South,Wuxian,Suzhou
+39887,tile_39887.png,B,med,fragmented cropland with water channels,author_photointerp_v1,D,Central,Hanjiang,Yangzhou
+26832,tile_26832.png,C,high,dense built-up area,author_photointerp_v1,D,North,Xuyi,Huai'an
+43392,tile_43392.png,D,high,river and water edge,author_photointerp_v1,C,South,Jiangpu,Nanjing
+49475,tile_49475.png,B,low,built-up corridor; nodata_heavy,author_photointerp_v1,B,South,Changshu,Suzhou
+44515,tile_44515.png,A,high,large orderly cropland fields,author_photointerp_v1,C,Central,Tongzhou,Nantong
+781,tile_00781.png,B,med,fragmented rural parcels,author_photointerp_v1,A,North,Ganyu,Lianyungang
+53347,tile_53347.png,D,high,open water,author_photointerp_v1,C,South,Yixing,Wuxi
+54513,tile_54513.png,B,med,cropland and industrial development,author_photointerp_v1,D,South,Wuxian,Suzhou
+33811,tile_33811.png,B,med,mixed cropland and built-up area,author_photointerp_v1,B,Central,Xinghua,Taizhou
+24764,tile_24764.png,C,med,dense built-up area,author_photointerp_v1,B,North,Hongze,Huai'an
+7359,tile_07359.png,B,med,mixed cropland and roadside development,author_photointerp_v1,C,North,Tongshan,Xuzhou
+10351,tile_10351.png,B,med,fragmented cropland with greenhouses,author_photointerp_v1,A,North,Guanyun,Lianyungang
+45682,tile_45682.png,B,med,mixed rural settlement and cropland,author_photointerp_v1,A,South,Jiangning,Nanjing
+51968,tile_51968.png,B,med,mixed cropland and scattered buildings,author_photointerp_v1,B,South,Liyang,Changzhou
+48620,tile_48620.png,B,med,fragmented cropland along transport corridor,author_photointerp_v1,B,South,Wujin,Changzhou
+52901,tile_52901.png,D,high,open water,author_photointerp_v1,A,South,Wuxi,Wuxi
+21392,tile_21392.png,B,med,cropland with industrial and greenhouse structures,author_photointerp_v1,C,North,Huaian,Huai'an
+18784,tile_18784.png,B,med,fragmented cropland and rural settlement,author_photointerp_v1,B,North,Funing,Yancheng
+18983,tile_18983.png,B,med,cropland and village mosaic,author_photointerp_v1,B,North,Lianshui,Huai'an
+7351,tile_07351.png,A,med,orderly aligned cropland fields,author_photointerp_v1,B,North,Pei,Xuzhou
+42673,tile_42673.png,C,med,dense settlement with water bodies,author_photointerp_v1,B,South,Dantu,Zhenjiang
+39137,tile_39137.png,B,med,mixed cropland and rural settlement,author_photointerp_v1,D,Central,Taixing,Taizhou
+43463,tile_43463.png,B,low,cropland and water; nodata_heavy,author_photointerp_v1,D,Central,Jingjiang,Taizhou
+20276,tile_20276.png,B,med,fragmented fields and village,author_photointerp_v1,B,North,Siyang,Suqian
+41946,tile_41946.png,D,low,pond/water complex; nodata_heavy,author_photointerp_v1,B,Central,Taixing,Taizhou
+23595,tile_23595.png,D,high,rectilinear aquaculture ponds,author_photointerp_v1,D,North,Dafeng,Yancheng
+20706,tile_20706.png,D,med,water-dominated with coastal fields,author_photointerp_v1,D,North,Siyang,Suqian
+36715,tile_36715.png,B,med,fragmented rural settlement in hilly terrain,author_photointerp_v1,B,South,Luhe,Nanjing
+50247,tile_50247.png,B,med,"mixed settlement, woodland, and cropland",author_photointerp_v1,C,South,Wuxi,Wuxi
+52187,tile_52187.png,B,med,fragmented hilly rural landscape,author_photointerp_v1,B,South,Liyang,Changzhou
+20495,tile_20495.png,C,med,dense industrial and built-up structures,author_photointerp_v1,B,North,Siyang,Suqian
+49461,tile_49461.png,C,med,built-up river corridor,author_photointerp_v1,C,South,Changshu,Suzhou
+10797,tile_10797.png,A,high,large aligned cropland fields,author_photointerp_v1,B,North,Tongshan,Xuzhou
+41983,tile_41983.png,A,high,large orderly cropland fields,author_photointerp_v1,D,Central,Tongzhou,Nantong
+37314,tile_37314.png,B,med,small regular cropland parcels,author_photointerp_v1,B,Central,Hai'an,Nantong
+35674,tile_35674.png,B,med,fragmented cropland and village,author_photointerp_v1,D,Central,Jiangdu,Yangzhou
+50828,tile_50828.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,D,South,Taicang,Suzhou
+53539,tile_53539.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,South,Gaochun,Nanjing
+23750,tile_23750.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,North,Huaian,Huai'an
+22914,tile_22914.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,B,North,Huaian,Huai'an
+45993,tile_45993.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,South,Jiangyin,Wuxi
+28492,tile_28492.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,C,Central,Xinghua,Taizhou
+36006,tile_36006.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,Central,Hai'an,Nantong
+27374,tile_27374.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,B,North,Hongze,Huai'an
+28145,tile_28145.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,North,Xuyi,Huai'an
+45540,tile_45540.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,A,Central,Haimen,Nantong
+45473,tile_45473.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Danyang,Zhenjiang
+15077,tile_15077.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,North,Suyu,Suqian
+47665,tile_47665.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,D,Central,Qidong,Nantong
+49940,tile_49940.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,South,Liyang,Changzhou
+41974,tile_41974.png,C,high,nodata_heavy; dense built-up or industrial structures dominant,author_photointerp_v1,B,Central,Tongzhou,Nantong
+11835,tile_11835.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Xuzhou,Xuzhou
+29321,tile_29321.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Dafeng,Yancheng
+30587,tile_30587.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,Central,Gaoyou,Yangzhou
+34349,tile_34349.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,D,Central,Jiangdu,Yangzhou
+31691,tile_31691.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,C,North,Dongtai,Yancheng
+18759,tile_18759.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,D,North,Huaiyin,Huai'an
+1429,tile_01429.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,D,North,Ganyu,Lianyungang
+25342,tile_25342.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,D,North,Yandu,Yancheng
+40419,tile_40419.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,Central,Taixing,Taizhou
+8158,tile_08158.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,North,Tongshan,Xuzhou
+42883,tile_42883.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Jiangpu,Nanjing
+25563,tile_25563.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,Central,Baoying,Yangzhou
+40941,tile_40941.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,A,Central,Taixing,Taizhou
+54774,tile_54774.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,South,Kunshan,Suzhou
+5758,tile_05758.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Feng,Xuzhou
+53786,tile_53786.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Yixing,Wuxi
+28744,tile_28744.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+41682,tile_41682.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,D,South,Dantu,Zhenjiang
+26310,tile_26310.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,North,Hongze,Huai'an
+48076,tile_48076.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Jurong,Zhenjiang
+22264,tile_22264.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,North,Huaian,Huai'an
+45703,tile_45703.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Jurong,Zhenjiang
+13223,tile_13223.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Shuyang,Suqian
+39898,tile_39898.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,D,Central,Taixing,Taizhou
+16231,tile_16231.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Binhai,Yancheng
+48866,tile_48866.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,South,Liyang,Changzhou
+40980,tile_40980.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,Central,Rudong,Nantong
+47559,tile_47559.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Jintan,Changzhou
+42954,tile_42954.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,D,Central,Taixing,Taizhou
+16809,tile_16809.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Siyang,Suqian
+37325,tile_37325.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,Central,Hai'an,Nantong
+15158,tile_15158.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,B,North,Binhai,Yancheng
+47923,tile_47923.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,Central,Qidong,Nantong
+49402,tile_49402.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Liyang,Changzhou
+57053,tile_57053.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,South,Wujiang,Suzhou
+8238,tile_08238.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Lianyungang,Lianyungang
+23483,tile_23483.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,North,Sihong,Suqian
+32976,tile_32976.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+46556,tile_46556.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,South,Shazhou,Suzhou
+52233,tile_52233.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,D,South,Xishan,Wuxi
+52404,tile_52404.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,South,Liyang,Changzhou
+47036,tile_47036.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Jintan,Changzhou
+17722,tile_17722.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Sheyang,Yancheng
+13282,tile_13282.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Binhai,Yancheng
+41113,tile_41113.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,South,Jiangpu,Nanjing
+47048,tile_47048.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,South,Changzhou,Changzhou
+31922,tile_31922.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,C,Central,Gaoyou,Yangzhou
+35164,tile_35164.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,Central,Jiangyan,Taizhou
+15105,tile_15105.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Shuyang,Suqian
+15781,tile_15781.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,North,Lianshui,Huai'an
+11958,tile_11958.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,D,North,Xiangshui,Yancheng
+23165,tile_23165.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,B,North,Yiancheng,Yancheng
+31696,tile_31696.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,North,Dongtai,Yancheng
+29788,tile_29788.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,North,Jinhu,Huai'an
+51298,tile_51298.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,South,Yixing,Wuxi
+34880,tile_34880.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,C,Central,Jiangdu,Yangzhou
+23175,tile_23175.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,D,North,Dafeng,Yancheng
+50991,tile_50991.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,South,Lishui,Nanjing
+29829,tile_29829.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,Central,Xinghua,Taizhou
+20291,tile_20291.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Huaiyin,Huai'an
+20554,tile_20554.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Jianhu,Yancheng
+53133,tile_53133.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,South,Xishan,Wuxi
+34336,tile_34336.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,Central,Gaoyou,Yangzhou
+49431,tile_49431.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,South,Wujin,Changzhou
+49704,tile_49704.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,South,Xishan,Wuxi
+46021,tile_46021.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,D,South,Shazhou,Suzhou
+14719,tile_14719.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,North,Binhai,Yancheng
+22218,tile_22218.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Sihong,Suqian
+25827,tile_25827.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,Central,Baoying,Yangzhou
+9475,tile_09475.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Tongshan,Xuzhou
+31424,tile_31424.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Dongtai,Yancheng
+50561,tile_50561.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,D,South,Taicang,Suzhou
+27893,tile_27893.png,D,high,nodata_heavy; open water or aquaculture dominant,author_photointerp_v1,D,North,Xuyi,Huai'an
+40650,tile_40650.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,South,Zhenjiang,Zhenjiang
+46559,tile_46559.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,South,Shazhou,Suzhou
+16369,tile_16369.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Suqian,Suqian
+8154,tile_08154.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,North,Tongshan,Xuzhou
+27930,tile_27930.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,North,Jinhu,Huai'an
+46298,tile_46298.png,C,high,dense built-up or industrial structures dominant,author_photointerp_v1,C,Central,Tongzhou,Nantong
+27993,tile_27993.png,A,med,orderly aligned cropland dominant,author_photointerp_v1,A,North,Dafeng,Yancheng
+43225,tile_43225.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,Central,Rugao,Nantong
+35987,tile_35987.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,B,Central,Hai'an,Nantong
+56597,tile_56597.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,South,Wujiang,Suzhou
+33533,tile_33533.png,B,med,fragmented cropland and rural mosaic dominant,author_photointerp_v1,A,Central,Gaoyou,Yangzhou
+21796,tile_21796.png,D,high,open water or aquaculture dominant,author_photointerp_v1,D,North,Sihong,Suqian
+36490,tile_36490.png,B,med,mixed rural parcels and industry,author_photointerp_v1,B,Central,Jiangdu,Yangzhou
+24545,tile_24545.png,B,med,fragmented cropland with industrial buildings,author_photointerp_v1,C,North,Jianhu,Yancheng
+2473,tile_02473.png,C,high,dense built-up blocks,author_photointerp_v1,C,North,Ganyu,Lianyungang
+42712,tile_42712.png,B,med,small mixed agricultural parcels,author_photointerp_v1,B,Central,Taixing,Taizhou
+8473,tile_08473.png,A,high,large orderly aligned fields,author_photointerp_v1,A,North,Donghai,Lianyungang
+40677,tile_40677.png,D,high,ponds and open water dominate,author_photointerp_v1,A,Central,Taixing,Taizhou
+48118,tile_48118.png,C,high,dense urban fabric,author_photointerp_v1,C,South,Xishan,Wuxi
+38367,tile_38367.png,D,high,large pond complex,author_photointerp_v1,A,Central,Jiangyan,Taizhou
+45256,tile_45256.png,D,high,open water dominates,author_photointerp_v1,D,South,Shazhou,Suzhou
+42442,tile_42442.png,C,high,dense built-up settlement,author_photointerp_v1,C,South,Yangzhong,Zhenjiang
+40378,tile_40378.png,D,high,large open water body,author_photointerp_v1,D,South,Nanjing,Nanjing
+25303,tile_25303.png,B,med,mixed parcels and rural settlement,author_photointerp_v1,C,Central,Baoying,Yangzhou
+51502,tile_51502.png,A,high,large homogeneous field blocks,author_photointerp_v1,A,South,Liyang,Changzhou
+22258,tile_22258.png,B,med,small regular but fragmented parcels,author_photointerp_v1,B,North,Qingjiang,Huai'an
+47342,tile_47342.png,D,high,ponds dominate tile,author_photointerp_v1,D,South,Jiangyin,Wuxi
+39119,tile_39119.png,B,med,mottled rural parcel mosaic,author_photointerp_v1,B,Central,Hanjiang,Yangzhou
+37004,tile_37004.png,C,high,dense industrial and urban structures,author_photointerp_v1,B,Central,Hanjiang,Yangzhou
+16409,tile_16409.png,B,med,irregular small cropland parcels,author_photointerp_v1,B,North,Lianshui,Huai'an
+53533,tile_53533.png,C,high,dense built-up and industrial area,author_photointerp_v1,D,South,Gaochun,Nanjing
+37796,tile_37796.png,C,high,dense urban development,author_photointerp_v1,C,Central,Yangzhou,Yangzhou
+10083,tile_10083.png,A,high,large orderly cropland blocks,author_photointerp_v1,A,North,Guanyun,Lianyungang
+35157,tile_35157.png,B,med,fragmented parcels with scattered water,author_photointerp_v1,B,Central,Jiangyan,Taizhou
+23515,tile_23515.png,D,low,uniform water-like surface,author_photointerp_v1,D,North,Huaiyin,Huai'an
+53068,tile_53068.png,C,high,dense urban structures,author_photointerp_v1,A,South,Gaochun,Nanjing
+26608,tile_26608.png,D,high,river and water area dominate,author_photointerp_v1,A,Central,Baoying,Yangzhou
+25533,tile_25533.png,D,high,open water and river channel,author_photointerp_v1,D,North,Hongze,Huai'an
+55204,tile_55204.png,D,high,open water dominates,author_photointerp_v1,D,South,Wuxian,Suzhou
+45293,tile_45293.png,B,med,small-field agricultural mosaic,author_photointerp_v1,B,Central,Qidong,Nantong
+27965,tile_27965.png,C,high,dense built-up area,author_photointerp_v1,C,Central,Xinghua,Taizhou
+14173,tile_14173.png,B,med,mixed fields and settlement,author_photointerp_v1,A,North,Tongshan,Xuzhou
+15940,tile_15940.png,B,med,cropland mixed with buildings,author_photointerp_v1,A,North,Suyu,Suqian
+31645,tile_31645.png,A,high,large aligned agricultural blocks,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+46048,tile_46048.png,D,high,pond and aquaculture grid,author_photointerp_v1,A,Central,Haimen,Nantong
+2887,tile_02887.png,A,high,large orderly fields,author_photointerp_v1,B,North,Feng,Xuzhou
+38905,tile_38905.png,C,high,dense town and industry,author_photointerp_v1,B,Central,Rugao,Nantong
+46222,tile_46222.png,B,med,irregular rural parcels,author_photointerp_v1,B,South,Jintan,Changzhou
+32178,tile_32178.png,D,high,open water body,author_photointerp_v1,A,Central,Gaoyou,Yangzhou
+11158,tile_11158.png,C,high,dense industrial complex,author_photointerp_v1,C,North,Guannan,Lianyungang
+55628,tile_55628.png,D,high,reservoir or open water,author_photointerp_v1,B,South,Yixing,Wuxi
+18140,tile_18140.png,B,med,fragmented cropland mosaic,author_photointerp_v1,B,North,Funing,Yancheng
+52403,tile_52403.png,B,med,scattered rural settlement and fields,author_photointerp_v1,A,South,Liyang,Changzhou
+21605,tile_21605.png,C,high,dense built-up area,author_photointerp_v1,C,North,Qingjiang,Huai'an
+14435,tile_14435.png,A,high,orderly large agricultural fields,author_photointerp_v1,B,North,Xinyi,Xuzhou
+52386,tile_52386.png,B,med,fragmented fields with rural settlement,author_photointerp_v1,A,South,Gaochun,Nanjing
+44463,tile_44463.png,A,high,large regular cropland blocks,author_photointerp_v1,A,South,Danyang,Zhenjiang
+57298,tile_57298.png,D,high,water body and channel dominate,author_photointerp_v1,D,South,Wujiang,Suzhou
+52900,tile_52900.png,D,high,open water dominates,author_photointerp_v1,D,South,Wuxi New District,Wuxi
+30613,tile_30613.png,C,high,dense urban-industrial fabric,author_photointerp_v1,C,Central,Xinghua,Taizhou
+19472,tile_19472.png,C,high,industrial built-up area,author_photointerp_v1,C,North,Sheyang,Yancheng
+58192,tile_58192.png,D,high,open water dominates,author_photointerp_v1,D,South,Wuxian,Suzhou
+30606,tile_30606.png,C,high,dense industrial and urban structures,author_photointerp_v1,C,Central,Xinghua,Taizhou
+44402,tile_44402.png,B,med,fragmented rural mosaic,author_photointerp_v1,B,South,Jiangpu,Nanjing
+44427,tile_44427.png,B,med,scattered settlement and parcels,author_photointerp_v1,B,South,Jiangning,Nanjing
+51277,tile_51277.png,A,high,large orderly fields,author_photointerp_v1,B,South,Liyang,Changzhou
+53398,tile_53398.png,C,high,dense built-up blocks,author_photointerp_v1,C,South,Kunshan,Suzhou
+33538,tile_33538.png,C,high,industrial built-up landscape,author_photointerp_v1,A,Central,Jiangdu,Yangzhou
+46990,tile_46990.png,B,med,peri-urban fragmented cropland,author_photointerp_v1,B,South,Jiangning,Nanjing
+8485,tile_08485.png,C,high,dense urban-industrial area,author_photointerp_v1,C,North,Donghai,Lianyungang
+46068,tile_46068.png,B,med,intensive fragmented agricultural parcels,author_photointerp_v1,C,Central,Qidong,Nantong
+33029,tile_33029.png,B,med,mixed fields and construction,author_photointerp_v1,A,North,Dongtai,Yancheng
+49211,tile_49211.png,D,med,water and pond area dominate,author_photointerp_v1,B,South,Taicang,Suzhou
+12095,tile_12095.png,C,high,dense urban fabric,author_photointerp_v1,C,North,Xuzhou,Xuzhou
+49157,tile_49157.png,B,med,fields interspersed with buildings,author_photointerp_v1,D,South,Wujin,Changzhou
+41459,tile_41459.png,C,high,dense built-up settlement,author_photointerp_v1,C,Central,Rugao,Nantong
+14868,tile_14868.png,A,high,large regular paddy fields,author_photointerp_v1,A,North,Suyu,Suqian
+16384,tile_16384.png,B,med,mixed settlement and small fields,author_photointerp_v1,A,North,Suyu,Suqian
+21145,tile_21145.png,D,high,open water body,author_photointerp_v1,D,North,Siyang,Suqian
+29596,tile_29596.png,D,high,aquaculture ponds and channels,author_photointerp_v1,D,North,Dafeng,Yancheng
+10855,tile_10855.png,B,med,fields with scattered settlement,author_photointerp_v1,A,North,Donghai,Lianyungang
+25833,tile_25833.png,B,med,fragmented agricultural mosaic,author_photointerp_v1,A,Central,Baoying,Yangzhou
+11630,tile_11630.png,B,med,mixed rural parcels,author_photointerp_v1,B,North,Xinyi,Xuzhou
+38059,tile_38059.png,B,med,peri-urban fragmented fields,author_photointerp_v1,C,Central,Hanjiang,Yangzhou
+39675,tile_39675.png,D,high,ponds and water dominate,author_photointerp_v1,A,Central,Rugao,Nantong
+53815,tile_53815.png,D,high,open water dominates,author_photointerp_v1,D,South,Xishan,Wuxi
+51494,tile_51494.png,D,high,wetland or open water dominates,author_photointerp_v1,A,South,Lishui,Nanjing
+41228,tile_41228.png,B,med,small-field agricultural mosaic,author_photointerp_v1,B,Central,Rudong,Nantong
+21171,tile_21171.png,C,high,dense industrial development,author_photointerp_v1,C,North,Huaian,Huai'an
+34341,tile_34341.png,B,med,fragmented rural fields,author_photointerp_v1,A,Central,Jiangdu,Yangzhou
+9471,tile_09471.png,C,high,dense built-up settlement,author_photointerp_v1,C,North,Tongshan,Xuzhou
+45190,tile_45190.png,B,med,irregular cropland and settlement,author_photointerp_v1,A,South,Jiangning,Nanjing
+42957,tile_42957.png,B,med,fields divided by roads and channels,author_photointerp_v1,A,Central,Taixing,Taizhou
+25335,tile_25335.png,B,med,fragmented agricultural parcels,author_photointerp_v1,D,North,Yandu,Yancheng
+15768,tile_15768.png,B,med,mixed small fields and settlement,author_photointerp_v1,B,North,Shuyang,Suqian
+38086,tile_38086.png,C,high,dense industrial structures,author_photointerp_v1,C,Central,Jiangyan,Taizhou
+42394,tile_42394.png,D,high,vegetated open water body,author_photointerp_v1,C,South,Nanjing,Nanjing
+43998,tile_43998.png,D,high,open water dominates,author_photointerp_v1,D,Central,Nantong,Nantong
+15281,tile_15281.png,B,med,fragmented fields and settlement,author_photointerp_v1,A,North,Suining,Xuzhou
+39896,tile_39896.png,D,high,water and port-like channel,author_photointerp_v1,D,Central,Taixing,Taizhou
+42744,tile_42744.png,B,med,small parcels with channels,author_photointerp_v1,B,Central,Tongzhou,Nantong
+35944,tile_35944.png,B,med,fragmented rural agricultural landscape,author_photointerp_v1,B,Central,Jiangdu,Yangzhou
+26363,tile_26363.png,C,med,built-up industrial area dominates,author_photointerp_v1,C,Central,Baoying,Yangzhou
+22076,tile_22076.png,A,high,large rectilinear fields,author_photointerp_v1,A,North,Jianhu,Yancheng
+40438,tile_40438.png,B,med,fields mixed with rural settlement,author_photointerp_v1,B,Central,Rugao,Nantong
+41204,tile_41204.png,D,high,ponds and water bodies dominate,author_photointerp_v1,B,Central,Rugao,Nantong
+38336,tile_38336.png,D,high,riverine water and wetland,author_photointerp_v1,C,Central,Yangzhou,Yangzhou
+38039,tile_38039.png,B,med,fragmented cropland mosaic,author_photointerp_v1,A,South,Luhe,Nanjing
+31434,tile_31434.png,B,med,mixed agricultural parcels,author_photointerp_v1,B,North,Dongtai,Yancheng
+26897,tile_26897.png,D,high,large pond and water area,author_photointerp_v1,D,North,Yandu,Yancheng
+41413,tile_41413.png,C,high,dense industrial built-up area,author_photointerp_v1,C,South,Zhenjiang,Zhenjiang
+36491,tile_36491.png,B,med,fragmented fields with rural buildings,author_photointerp_v1,B,Central,Jiangdu,Yangzhou
+44696,tile_44696.png,B,med,mixed small parcels and settlement,author_photointerp_v1,A,South,Dantu,Zhenjiang
+31650,tile_31650.png,B,med,small rectangular parcels and settlement,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+15955,tile_15955.png,B,med,fragmented fields near village,author_photointerp_v1,A,North,Suyu,Suqian
+42225,tile_42225.png,B,low,nodata_heavy,author_photointerp_v1,B,Central,Tongzhou,Nantong
+25630,tile_25630.png,A,high,large aligned fields,author_photointerp_v1,D,North,Dafeng,Yancheng
+32195,tile_32195.png,B,med,mixed parcels and settlement,author_photointerp_v1,A,Central,Gaoyou,Yangzhou
+48445,tile_48445.png,C,high,dense industrial structures,author_photointerp_v1,C,Central,Qidong,Nantong
+42195,tile_42195.png,C,high,dense built-up area,author_photointerp_v1,C,Central,Taixing,Taizhou
+36257,tile_36257.png,C,high,built-up and construction,author_photointerp_v1,C,Central,Hai'an,Nantong
+53755,tile_53755.png,A,high,orderly aligned fields,author_photointerp_v1,A,South,Gaochun,Nanjing
+53387,tile_53387.png,C,high,dense built-up area,author_photointerp_v1,C,South,Suzhou,Suzhou
+17456,tile_17456.png,B,med,fragmented rural parcels,author_photointerp_v1,B,North,Huaiyin,Huai'an
+30389,tile_30389.png,D,high,ponds and waterworks,author_photointerp_v1,D,North,Dongtai,Yancheng
+21356,tile_21356.png,B,med,mixed fields and settlement,author_photointerp_v1,B,North,Sihong,Suqian
+42500,tile_42500.png,A,low,nodata_heavy,author_photointerp_v1,D,Central,Tongzhou,Nantong
+33787,tile_33787.png,B,med,fragmented rural mosaic,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+16653,tile_16653.png,C,high,dense urban fabric,author_photointerp_v1,C,North,Binhai,Yancheng
+43985,tile_43985.png,D,low,nodata_heavy,author_photointerp_v1,A,South,Shazhou,Suzhou
+33526,tile_33526.png,A,high,large orderly fields,author_photointerp_v1,B,Central,Gaoyou,Yangzhou
+12124,tile_12124.png,B,med,fields interspersed with village,author_photointerp_v1,B,North,Pizhou,Xuzhou
+34909,tile_34909.png,D,high,rectangular ponds,author_photointerp_v1,D,Central,Hai'an,Nantong
+48931,tile_48931.png,B,med,mixed peri-urban land cover,author_photointerp_v1,D,South,Changshu,Suzhou
+54707,tile_54707.png,D,high,open water,author_photointerp_v1,B,South,Yixing,Wuxi
+55201,tile_55201.png,D,high,open water,author_photointerp_v1,D,South,Wuxian,Suzhou
+20984,tile_20984.png,A,high,large aligned fields,author_photointerp_v1,A,North,Jianhu,Yancheng
+36464,tile_36464.png,B,med,fragmented fields and houses,author_photointerp_v1,B,Central,Yizheng,Yangzhou
+55883,tile_55883.png,D,high,open water,author_photointerp_v1,D,South,Wuxian,Suzhou
+50546,tile_50546.png,C,high,dense industrial structures,author_photointerp_v1,A,South,Changshu,Suzhou
+29538,tile_29538.png,A,high,orderly fields,author_photointerp_v1,A,Central,Gaoyou,Yangzhou
+21833,tile_21833.png,A,high,large rectangular fields,author_photointerp_v1,A,North,Huaian,Huai'an
+39587,tile_39587.png,A,high,large aligned fields,author_photointerp_v1,B,South,Luhe,Nanjing
+50511,tile_50511.png,B,med,mixed settlement and fields,author_photointerp_v1,C,South,Wuxi,Wuxi
+40114,tile_40114.png,D,high,river and bare water,author_photointerp_v1,D,Central,Yizheng,Yangzhou
+2208,tile_02208.png,B,med,fragmented cropland and village,author_photointerp_v1,B,North,Ganyu,Lianyungang
+29801,tile_29801.png,D,high,aquaculture ponds,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+58422,tile_58422.png,D,high,open water,author_photointerp_v1,D,South,Wuxian,Suzhou
+15580,tile_15580.png,C,high,dense built-up area,author_photointerp_v1,B,North,Guannan,Lianyungang
+39882,tile_39882.png,A,high,aligned cropland strips,author_photointerp_v1,A,South,Zhenjiang,Zhenjiang
+48119,tile_48119.png,C,high,dense industrial structures,author_photointerp_v1,C,South,Xishan,Wuxi
+37280,tile_37280.png,C,high,dense built-up area,author_photointerp_v1,C,Central,Jiangdu,Yangzhou
+51354,tile_51354.png,B,med,fragmented field mosaic,author_photointerp_v1,A,South,Changshu,Suzhou
+40112,tile_40112.png,A,high,large orderly fields,author_photointerp_v1,B,South,Luhe,Nanjing
+46564,tile_46564.png,D,high,open water dominates,author_photointerp_v1,C,Central,Tongzhou,Nantong
+32982,tile_32982.png,D,high,open water,author_photointerp_v1,D,Central,Gaoyou,Yangzhou
+45027,tile_45027.png,B,med,fragmented cropland and settlement,author_photointerp_v1,B,Central,Haimen,Nantong
+17472,tile_17472.png,B,med,mixed fields and ponds,author_photointerp_v1,B,North,Lianshui,Huai'an
+52199,tile_52199.png,B,med,fragmented fields and settlement,author_photointerp_v1,D,South,Yixing,Wuxi
+55914,tile_55914.png,C,high,dense urban fabric,author_photointerp_v1,D,South,Wujiang,Suzhou
+40903,tile_40903.png,A,med,orderly field grid,author_photointerp_v1,C,South,Zhenjiang,Zhenjiang
+39883,tile_39883.png,A,high,large rectangular fields,author_photointerp_v1,A,South,Zhenjiang,Zhenjiang
+9025,tile_09025.png,B,med,fragmented cropland and village,author_photointerp_v1,A,North,Donghai,Lianyungang
+13481,tile_13481.png,C,high,dense built-up area,author_photointerp_v1,B,North,Shuyang,Suqian
+4569,tile_04569.png,C,high,dense built-up area,author_photointerp_v1,C,North,Ganyu,Lianyungang
+23307,tile_23307.png,D,high,open water,author_photointerp_v1,D,North,Huaiyin,Huai'an
+43700,tile_43700.png,B,med,mixed fields and settlement,author_photointerp_v1,A,South,Danyang,Zhenjiang
+43175,tile_43175.png,B,med,fragmented rural mosaic,author_photointerp_v1,B,South,Dantu,Zhenjiang
+47845,tile_47845.png,C,high,dense built-up area,author_photointerp_v1,C,South,Wujin,Changzhou
+49736,tile_49736.png,A,med,orderly field grid,author_photointerp_v1,C,South,Changshu,Suzhou
+37332,tile_37332.png,A,low,nodata_heavy,author_photointerp_v1,A,Central,Rudong,Nantong
+44011,tile_44011.png,D,high,open water,author_photointerp_v1,B,Central,Tongzhou,Nantong
+24043,tile_24043.png,B,med,mixed fields and settlement,author_photointerp_v1,C,North,Yiancheng,Yancheng
+10548,tile_10548.png,B,med,fragmented fields and ponds,author_photointerp_v1,B,North,Pizhou,Xuzhou
+30357,tile_30357.png,B,med,small parcels and houses,author_photointerp_v1,A,Central,Xinghua,Taizhou
+22673,tile_22673.png,A,med,orderly field grid,author_photointerp_v1,D,North,Huaiyin,Huai'an
+48868,tile_48868.png,B,med,mixed long parcels and ponds,author_photointerp_v1,B,South,Jintan,Changzhou
+43205,tile_43205.png,A,high,large rectangular fields,author_photointerp_v1,D,Central,Jingjiang,Taizhou
+15758,tile_15758.png,B,med,fields interspersed with village,author_photointerp_v1,B,North,Shuyang,Suqian
+37289,tile_37289.png,C,high,dense built-up area,author_photointerp_v1,D,Central,Taizhou,Taizhou
+44669,tile_44669.png,C,high,dense built-up area,author_photointerp_v1,C,South,Jiangning,Nanjing
+16781,tile_16781.png,B,med,fragmented cropland and settlement,author_photointerp_v1,C,North,Suining,Xuzhou
+6139,tile_06139.png,A,med,orderly fields,author_photointerp_v1,D,North,Ganyu,Lianyungang
+45288,tile_45288.png,A,med,large aligned fields,author_photointerp_v1,A,Central,Qidong,Nantong
+38562,tile_38562.png,B,med,mixed fields and settlement,author_photointerp_v1,B,South,Luhe,Nanjing
+38117,tile_38117.png,A,med,orderly field grid,author_photointerp_v1,D,Central,Rugao,Nantong
+45524,tile_45524.png,A,high,large rectangular fields,author_photointerp_v1,D,Central,Nantong,Nantong
+43953,tile_43953.png,B,med,mixed peri-urban fields,author_photointerp_v1,A,South,Wujin,Changzhou
+49742,tile_49742.png,B,med,fragmented rural mosaic,author_photointerp_v1,D,South,Changshu,Suzhou
+38834,tile_38834.png,D,high,open water,author_photointerp_v1,B,South,Luhe,Nanjing
+24490,tile_24490.png,B,med,mixed ponds and fields,author_photointerp_v1,D,North,Sihong,Suqian
+51972,tile_51972.png,D,high,open water,author_photointerp_v1,A,South,Yixing,Wuxi
+25252,tile_25252.png,B,med,mixed fields and settlement,author_photointerp_v1,D,North,Sihong,Suqian
+36266,tile_36266.png,A,high,large aligned fields,author_photointerp_v1,A,Central,Hai'an,Nantong
+9281,tile_09281.png,B,med,fragmented fields and village,author_photointerp_v1,A,North,Donghai,Lianyungang
+38588,tile_38588.png,C,high,dense built-up area,author_photointerp_v1,A,Central,Hanjiang,Yangzhou
+46539,tile_46539.png,D,high,aquaculture ponds,author_photointerp_v1,C,South,Jiangyin,Wuxi
+38928,tile_38928.png,C,high,dense urban fabric,author_photointerp_v1,A,Central,Rudong,Nantong
+48932,tile_48932.png,A,high,large rectangular fields,author_photointerp_v1,C,South,Changshu,Suzhou
+9574,tile_09574.png,B,med,fragmented fields and settlement,author_photointerp_v1,D,North,Lianyungang,Lianyungang
+37073,tile_37073.png,B,med,mixed fields and village,author_photointerp_v1,D,Central,Rudong,Nantong
+37601,tile_37601.png,C,high,dense built-up area,author_photointerp_v1,B,Central,Rudong,Nantong
+52237,tile_52237.png,B,low,nodata_heavy,author_photointerp_v1,C,South,Wuxian,Suzhou
+45792,tile_45792.png,D,high,open water,author_photointerp_v1,B,Central,Haimen,Nantong
+56821,tile_56821.png,A,high,large aligned fields,author_photointerp_v1,D,South,Wuxian,Suzhou
+37066,tile_37066.png,A,high,orderly field grid,author_photointerp_v1,A,Central,Hai'an,Nantong
+20356,tile_20356.png,A,high,large rectangular fields,author_photointerp_v1,D,North,Sheyang,Yancheng
+48135,tile_48135.png,B,med,mixed fields and settlement,author_photointerp_v1,B,South,Jiangyin,Wuxi
+36803,tile_36803.png,B,med,fragmented cropland and village,author_photointerp_v1,A,Central,Hai'an,Nantong
+16374,tile_16374.png,C,high,dense industrial structures,author_photointerp_v1,C,North,Suyu,Suqian
+53342,tile_53342.png,D,high,open water,author_photointerp_v1,B,South,Yixing,Wuxi
+4733,tile_04733.png,C,high,dense urban fabric,author_photointerp_v1,C,North,Pei,Xuzhou
