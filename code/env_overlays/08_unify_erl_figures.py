@@ -65,15 +65,52 @@ for src_svg, dst_stem, old, new in JOBS:
     out_svg = dst_stem.with_suffix(".svg")
     out_svg.write_text(patched, encoding="utf-8")
 
+    out_pdf = dst_stem.with_suffix(".pdf")
+    out_png = dst_stem.with_suffix(".png")
+
+    if dst_stem.name == "fig1_framework":
+        # Edit the native matplotlib vector PDF directly to preserve Cartopy <clipPath> on Panel a
+        src_pdf = AGSYS_FIG / "fig1_framework.pdf"
+        pdf_doc = fitz.open(str(src_pdf))
+        pg = pdf_doc[0]
+        rects = pg.search_for("c  Windows along the visual regularity score P(A | cropland)")
+        assert rects, "Panel c title not found in fig1_framework.pdf"
+        r = rects[0]
+        pg.add_redact_annot(fitz.Rect(r.x0 - 1, r.y0 - 1, r.x1 + 2, r.y1 + 1), fill=(1, 1, 1))
+        pg.apply_redactions()
+
+        arial_b = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+        arial_bi = "/System/Library/Fonts/Supplemental/Arial Bold Italic.ttf"
+        col = (0x2B / 255.0, 0x2B / 255.0, 0x2B / 255.0)
+        x, y = 7.2, 216.76
+        f_b = fitz.Font(fontfile=arial_b)
+        f_bi = fitz.Font(fontfile=arial_bi)
+        pg.insert_font(fontname="ab", fontfile=arial_b)
+        pg.insert_font(fontname="abi", fontfile=arial_bi)
+
+        prefix = "c  Windows along the visual regularity score ("
+        pg.insert_text((x, y), prefix, fontname="ab", fontsize=8.0, color=col)
+        x += f_b.text_length(prefix, fontsize=8.0)
+        pg.insert_text((x, y), "P", fontname="abi", fontsize=8.0, color=col)
+        x += f_bi.text_length("P", fontsize=8.0) + 0.3
+        pg.insert_text((x, y + 1.6), "org", fontname="ab", fontsize=5.6, color=col)
+        x += f_b.text_length("org", fontsize=5.6) + 0.2
+        pg.insert_text((x, y), ")", fontname="ab", fontsize=8.0, color=col)
+
+        pdf_doc.save(str(out_pdf), garbage=4, deflate=True)
+        pix = pg.get_pixmap(dpi=300, alpha=False)
+        pix.save(str(out_png))
+        pdf_doc.close()
+        print(f"OK (native PDF): {out_png} ({pix.width}x{pix.height})")
+        continue
+
     doc = fitz.open(str(out_svg))
     pdf_bytes = doc.convert_to_pdf()
     doc.close()
-    out_pdf = dst_stem.with_suffix(".pdf")
     out_pdf.write_bytes(pdf_bytes)
 
     pdf_doc = fitz.open("pdf", pdf_bytes)
     pix = pdf_doc[0].get_pixmap(dpi=300, alpha=False)
-    out_png = dst_stem.with_suffix(".png")
     pix.save(str(out_png))
     pdf_doc.close()
     print(f"OK: {out_png} ({pix.width}x{pix.height})")
